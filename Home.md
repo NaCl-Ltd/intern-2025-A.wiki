@@ -285,6 +285,11 @@ end
 $ sudo chown -R <ユーザ名>:<グループ名> db/migrate
 ```
 
+マイグレーションを実行
+```bash
+$ docker compose exec app rails db:migrate
+```
+
 #### Tips: データはどこで保存されている？
 データは以下の`update`メソッドで保存されています。
 `update`メソッドに渡す`user_params`に先ほど追加した、`introduction`が追加されています。
