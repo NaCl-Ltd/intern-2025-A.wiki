@@ -160,8 +160,6 @@ $ rails routes | grep micropost
 ここで表示されるルーティング名（`latest_microposts`など）は末尾に `_path` をつける（`latest_microposts_path`など）ことで、コード内から変数によって参照できます。
 
 ### フォローしているユーザのポストを取得する
-#### もしかしたらバグるかも
- modelでcurrent_user参照できないかも？もしそうだったら引数でcontrollerから渡す。アドリブでok
 
 app/models/micropost.rb
 ```diff
